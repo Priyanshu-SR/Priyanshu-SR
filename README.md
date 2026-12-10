@@ -1,15 +1,14 @@
-# Hi, I’m Priyanshu SR
+![Priyanshu SR — AI automation, applied AI, and GTM engineering](./assets/profile-cover.jpg)
 
-**AI Automation Engineer | Python · FastAPI · LLM Workflows · Backend & GTM Automation**
+**AI Automation Engineer · Applied AI Engineer · GTM Engineer**  
+Former Data Analyst · Based in India
 
-I build Python backends and automation that connect APIs, CRMs, and LLMs. My background in data analysis and reporting helps me design workflows that give sales and operations teams information they can act on.
+I started out reconciling records and building reports for people who had to act on them. That experience still shapes how I design automation. When a customer replies, what do we know about their intent, who needs that information, and what should happen next?
 
-## What I build
+## From a conversation to a follow-up
 
-- **Lead qualification and CRM workflows.** Built an n8n pipeline that connects CRM data, WhatsApp conversations, and MongoDB. It uses structured LLM outputs to summarize conversations, classify intent, and score lead qualification for a management dashboard.
-- **AI-assisted sales call review.** Built a workflow that uses Python to prepare transcripts for LLM evaluation and records the results in Google Sheets for managers to review call quality and training needs.
-- **Backend integrations and analytics.** Work with FastAPI, REST APIs, webhooks, and HubSpot integrations. Use SQL, Python, and Power BI for operational reporting and business analysis.
+![An illustrated workflow. A customer conversation becomes an intent classification, then a CRM follow-up such as an email or a meeting.](./assets/conversation-flow.jpg)
 
-Based in India and open to remote roles in applied AI, automation, and Python backend engineering.
+I use **n8n and webhooks** to move information between tools, **LLMs** to extract intent from conversations, and **HubSpot** to put that context where a sales team can use it. When I look for gaps in a workflow, I still reach for **SQL and Power BI**.
 
-[LinkedIn](https://linkedin.com/in/priyanshusr)
+Open to remote opportunities in AI automation, applied AI, and GTM engineering. [Connect on LinkedIn ↗](https://www.linkedin.com/in/priyanshusr/)
