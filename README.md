@@ -1,14 +1,14 @@
-![Priyanshu SR — AI automation, applied AI, and GTM engineering](./assets/profile-cover.jpg)
+<p align="center">
+  <a href="https://priyanshusr.vercel.app"><picture><source media="(max-width: 600px)" srcset="./assets/intro-phone.svg"><img src="./assets/intro.svg" width="100%" align="top" alt="Priyanshu SR, Applied AI and Automation Engineer. I build AI agents and automations that take repetitive work off sales and marketing teams, and connect the tools they already use."></picture></a>
+  <a href="https://priyanshusr.vercel.app"><picture><source media="(max-width: 600px)" srcset="./assets/portfolio-phone.png"><img src="./assets/portfolio.png" width="32%" align="top" alt="See my portfolio"></picture></a>
+  <a href="https://priyanshusr.vercel.app/#contact"><picture><source media="(max-width: 600px)" srcset="./assets/message-phone.png"><img src="./assets/message.png" width="32%" align="top" alt="Send me a message"></picture></a>
+  <a href="https://www.linkedin.com/in/priyanshusr/"><picture><source media="(max-width: 600px)" srcset="./assets/linkedin-phone.png"><img src="./assets/linkedin.png" width="32%" align="top" alt="Find me on LinkedIn"></picture></a>
+</p>
 
-**AI Automation Engineer · Applied AI Engineer · GTM Engineer**  
-Former Data Analyst · Based in India
+<p align="center">
+  <a href="https://priyanshusr.vercel.app/#journey"><picture><source media="(max-width: 600px)" srcset="./assets/solutions-phone.svg"><img src="./assets/solutions.svg" width="100%" align="top" alt="Problems I solve. Leads wait too long for a reply: An AI agent that answers, qualifies them and hands the good ones to a person. Reps research every lead by hand: Automatic company lookup, lead scoring and short briefs before each call. Nobody has time to review sales calls: Every call transcribed and scored, so you can see who needs training. Social media takes all week: Research, drafts, clips and scheduling, with one approval from you. Your tools don't talk to each other: Connected apps and CRM, with retries when something fails. Reports are put together by hand: Dashboards that collect the numbers and update themselves."></picture></a>
+</p>
 
-I started out reconciling records and building reports for people who had to act on them. That experience still shapes how I design automation. When a customer replies, what do we know about their intent, who needs that information, and what should happen next?
-
-## From a conversation to a follow-up
-
-![An illustrated workflow. A customer conversation becomes an intent classification, then a CRM follow-up such as an email or a meeting.](./assets/conversation-flow.jpg)
-
-I use **n8n and webhooks** to move information between tools, **LLMs** to extract intent from conversations, and **HubSpot** to put that context where a sales team can use it. When I look for gaps in a workflow, I still reach for **SQL and Power BI**.
-
-Open to remote opportunities in AI automation, applied AI, and GTM engineering. [Connect on LinkedIn ↗](https://www.linkedin.com/in/priyanshusr/)
+<p align="center">
+  <a href="https://priyanshusr.vercel.app/#skills"><picture><source media="(max-width: 600px)" srcset="./assets/skills-phone.png"><img src="./assets/skills.png" width="100%" align="top" alt="What I work with. AI automation: Workflow design, Webhooks, API integrations, CRM automation, Document processing, Error handling. Applied AI: AI agents, LLM integration, Prompt engineering, RAG, Voice agents, Python &amp; APIs. GTM engineering: Lead enrichment, Lead scoring, Outreach automation, Sales briefs, Buying signals, Social media automation. Data analysis: SQL, Dashboards, Campaign analysis, A/B testing, Spatial analysis, Data validation."></picture></a>
+</p>
